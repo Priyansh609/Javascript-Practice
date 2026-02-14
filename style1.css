@@ -1,0 +1,114 @@
+/* body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #e0e5ec;
+}
+#myh1{
+    font-size: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+    color: #1b3a65;
+
+}
+#container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #2367c6;
+}
+#display{
+    font-size: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+    color: #1b3a65;
+}
+#controls button{
+    font-size : 1.5rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    margin: 5px;
+    min-width: 125px;
+    border:none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+#startBtn{
+    font-size: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+    color: #1b3a65;
+}
+#stopBtn{
+    font-size: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+    color: #1b3a65;
+}
+#resetBtn{
+    font-size: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+    color: #1b3a65;
+}
+
+button{
+    width: 100px;
+    height: 100px;
+    font-size: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+    color: #939aa4;
+    border:none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #0a0e14;
+    box-shadow: 6px 6px 10px rgba(163, 177, 198, 0.6),
+        -6px -6px 10px rgba(255, 255, 255, 0.5);
+    transition: all 0.2s ease;
+    margin-top: 10px;
+}
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+#calculator{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #2367c6;
+}
+button:hover{
+    transform: translateY(-2px);
+    box-shadow: 8px 8px 12px rgba(163, 177, 198, 0.7),
+        -8px -8px 12px rgba(255, 255, 255, 0.6);
+}
+button:active{
+    transform: translateY(1px);
+    box-shadow: inset 4px 4px 8px rgba(163, 177, 198, 0.7),
+        inset -4px -4px 8px rgba(255, 255, 255, 0.6);
+}
+#display{
+    font-size: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+    color: #1b3a65;
+} */
+#box1{
+    width: 300px;
+    height: 300px;
+    background-color: lightgreen;
+    text-align: center;
+    font-size: 4rem;
+    font-family: 'Courier New', Courier, monospace;
+
+} 
+#mybutton{
+   font-size: 4rem;
+   font-family: 'Courier New', Courier, monospace;
+   background-color: lightgreen;
+}

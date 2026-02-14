@@ -1,0 +1,280 @@
+
+#mylabel {
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: 'Arial', sans-serif;
+
+}
+
+#mydiv {
+    text-align: center;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 1.5em;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.btn:hover {
+    background-color: #45a049;
+    transition: background-color 0.3s ease;
+}
+
+.btn:active {
+    background-color: #45a049;
+    transition: background-color 0.3s ease;
+}
+
+#butn {
+    padding: 10px 20px;
+    font-size: 1.5em;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#dice {
+    font-size: 10em;
+    text-align: center;
+
+}
+
+#result {
+    text-align: center;
+    font-size: 5em;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+#ageLabel {
+    font-size: 2em;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+#ageInput {
+    font-size: 2em;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+#submitBtn {
+    padding: 10px 20px;
+    font-size: 1.5em;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.card {
+    font-size: 2em;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+#subscribeCheck {
+    font-size: 2em;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+#cardCheck {
+    font-size: 2em;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+#subscribeLabel {
+    font-size: 2em;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+#submitBtn2 {
+    padding: 10px 20px;
+    font-size: 1.5em;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#visa {
+    font-size: 2em;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+#mastercard {
+    font-size: 2em;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+#amex {
+    font-size: 2em;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #e0e5ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+form {
+    background-color: #e0e5ec;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 9px 9px 16px rgb(163, 177, 198, 0.6), -9px -9px 16px rgba(255, 255, 255, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 320px;
+    width: 100%;
+}
+
+/* h1 {
+    color: #4d4d4d;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+*/
+
+#textbox {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 50px;
+    background: #e0e5ec;
+    box-shadow: inset 6px 6px 10px 0 rgba(163, 177, 198, 0.7),
+        inset -6px -6px 10px 0 rgba(255, 255, 255, 0.8);
+    font-size: 1.2rem;
+    text-align: center;
+    color: #4d4d4d;
+    outline: none;
+}
+
+.unit-group {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+input[type="radio"] {
+    margin-right: 5px;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+label {
+    font-size: 1.1rem;
+    color: #4d4d4d;
+    cursor: pointer;
+}
+
+#submitBtn {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 6px 6px 10px rgba(163, 177, 198, 0.6),
+        -6px -6px 10px rgba(255, 255, 255, 0.5);
+    transition: all 0.2s ease;
+    margin-top: 10px;
+}
+
+#submitBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 8px 8px 12px rgba(163, 177, 198, 0.7),
+        -8px -8px 12px rgba(255, 255, 255, 0.6);
+}
+
+#submitBtn:active {
+    transform: translateY(1px);
+    box-shadow: inset 4px 4px 8px rgba(163, 177, 198, 0.7),
+        inset -4px -4px 8px rgba(255, 255, 255, 0.6);
+}
+
+#result {
+    margin-top: 25px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #4d4d4d;
+    min-height: 2.4rem;
+    /* Valid height to prevent jumping */
+}
+#container{
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #4d4d4d;
+    font-family: 'Arial', sans-serif;
+}
+button{
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 6px 6px 10px rgba(163, 177, 198, 0.6),
+        -6px -6px 10px rgba(255, 255, 255, 0.5);
+    transition: all 0.2s ease;
+    margin-top: 10px;
+}
+button:hover{
+    transform: translateY(-2px);
+    box-shadow: 8px 8px 12px rgba(163, 177, 198, 0.7),
+        -8px -8px 12px rgba(255, 255, 255, 0.6);
+}
+button:active{
+    transform: translateY(1px);
+    box-shadow: inset 4px 4px 8px rgba(163, 177, 198, 0.7),
+        inset -4px -4px 8px rgba(255, 255, 255, 0.6);
+}
+input{
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #4d4d4d;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+}
